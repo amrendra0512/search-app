@@ -1,0 +1,36 @@
+.search-container {
+  width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.input-box {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  font-size: 16px;
+}
+
+.results {
+  margin-top: 20px;
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+  padding: 10px;
+}
+.result-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+.result-item:last-child {
+  border-bottom: none;
+}
+.error {
+  color: red;
+  margin-top: 10px;
+}
+.empty {
+  text-align: center;
+  color: #777;
+  padding: 10px;
+}

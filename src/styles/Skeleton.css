@@ -1,0 +1,16 @@
+.skeleton {
+  height: 40px;
+  background: linear-gradient(90deg, #eee, #ddd, #eee);
+  border-radius: 6px;
+  margin-bottom: 10px;
+  animation: shine 1.4s infinite;
+}
+
+@keyframes shine {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: 200px 0;
+  }
+}
